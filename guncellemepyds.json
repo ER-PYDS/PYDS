@@ -1,5 +1,5 @@
 {
-  "surum": "1.9.32",
-  "notlar": "1-Öğrenci Yönetimi Bölümü ve Nöbet Nağıtımı güncellendi.\n2-Öğretmen ayar bölümünde özel mazeret günlerini toplu olarak girme eklendi.\n3- Geliştirilmeye devam ediyor, Güncellemede yeniden başlamaz ise indirilmiş yeni dosyaya çift tıklayıp açınız eskisini siliniz.",
+  "surum": "1.10.2",
+  "notlar": "1-Öğrenci Modülü yenilendi.\n2-Öğrenci yoklama takibi, evci çarşı izni gibi birçok özellik eklendi.\n3- Geliştirilmeye devam ediyor, Güncellemede yeniden başlamaz ise indirilmiş yeni dosyaya çift tıklayıp açınız eskisini siliniz.",
   "link": "https://github.com/ER-PYDS/PYDS/releases/download/V1.0/Pansiyon_Nobet.exe"
 }
