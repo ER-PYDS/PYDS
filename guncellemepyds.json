@@ -1,5 +1,5 @@
 {
-  "surum": "1.10.2",
-  "notlar": "1-Öğrenci Modülü yenilendi.\n2-Öğrenci yoklama takibi, evci çarşı izni gibi birçok özellik eklendi.\n3- Geliştirilmeye devam ediyor, Güncellemede yeniden başlamaz ise indirilmiş yeni dosyaya çift tıklayıp açınız eskisini siliniz.",
+  "surum": "1.11.14",
+  "notlar": "1- Kullanım Klavuzu ve Öğrenci Modülünde Güncellenmeler yapıldı.\n2- Öğrenci Yoklama Listesinde Katlara Göre Ayrı Liste Oluşturma Eklendi.\n3- Belletmen Dağıtım Algoritması Güncellendi.\n4- Birçok Yeni Özellik Eklendi, Güncelleme dosyası indirildikten sonra yeniden başlamaz ise inen yeni dosyaya çift tıklayarak başlatınız.",
   "link": "https://huggingface.co/datasets/ercan547/PYDS/resolve/main/Pansiyon_Nobet.exe"
 }
