@@ -1,5 +1,5 @@
 {
   "surum": "1.11.14",
-  "notlar": "1- Kullanım Klavuzu ve Öğrenci Modülünde Güncellenmeler yapıldı.\n2- Öğrenci Yoklama Listesinde Katlara Göre Ayrı Liste Oluşturma Eklendi.\n3- Belletmen Dağıtım Algoritması Güncellendi.\n4- Birçok Yeni Özellik Eklendi, Güncelleme dosyası indirildikten sonra yeniden başlamaz ise inen yeni dosyaya çift tıklayarak başlatınız.vg",
+  "notlar": "1- Kullanım Kılavuzu ve Öğrenci Modülünde Güncellenmeler yapıldı.\n2- Öğrenci Yoklama Listesinde Katlara Göre Ayrı Liste Oluşturma Eklendi.\n3- Belletmen Dağıtım Algoritması Güncellendi.\n4- Birçok Yeni Özellik Eklendi, Güncelleme dosyası indirildikten sonra yeniden başlamaz ise inen yeni dosyaya çift tıklayarak başlatınız.vg",
   "link": "https://huggingface.co/datasets/ercan547/PYDS/resolve/main/Pansiyon_Nobet.exe"
 }
